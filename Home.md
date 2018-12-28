@@ -1,4 +1,4 @@
-# K2HASH Node.js [![To Japanese](../wiki/images/en.png)](Home_jpn)
+# K2HASH Node.js [![To Japanese](https://github.com/yahoojapan/k2hash_nodejs/wiki/images/en.png)](Home_jpn)
 
 **K2HASH Node.js** (addon library for Node.js) a Node.js addon library which wraps **K2HASH** KVS (key-value store) library with some uniq features.  
 Using **K2HASH Node.js**, all functions provided by the **K2HASH** library can be used from the server side JavaScript environment Node.js.  
